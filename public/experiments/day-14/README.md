@@ -1,0 +1,3 @@
+# Fourteen-day BranchWise experiment
+
+Choose either 14 real workdays or a virtual timeline of 14 explicitly labeled work periods. The virtual timeline is a teaching shortcut and does not represent two weeks of lived work, fatigue, learning, or requirement change. Start from a shared commit and use a fixed task/check-in per period. Record synchronization from main separately from integration to main. The end-only branch stays open until Day 14; the daily condition integrates each day's finished work. Measure branch lifetime, sync events, integration attempts, conflicts, resolution and test minutes, and completed tasks. Repeat trials before drawing conclusions.

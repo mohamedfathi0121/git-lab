@@ -1,0 +1,3 @@
+trial,condition,branch_lifetime_days,sync_events,integration_attempts,conflicts,resolution_minutes,test_minutes,completed_tasks,notes
+1,Daily,14,0,14,0,0,0,14,
+2,End-only,14,0,1,0,0,0,14,
